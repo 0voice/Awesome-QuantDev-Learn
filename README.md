@@ -905,6 +905,7 @@ X_new = pca.fit_transform(data_matrix)
 | **Yahoo Finance API** | 可获取美股、基金数据     |
 | **Bloomberg**         | 高端全面服务，需专线与授权  |
 | **Quandl**            | 提供金融、经济、另类数据接口 |
+| **AI K-Stock Data** | 韩国股票（KOSPI/KOSDAQ/KONEX）T+1 确认收盘价、DART 披露时间与季度业绩，免费远程 MCP，无需 API 密钥：https://aikstockdata.com |
 
 ```python
 # 示例：用 Tushare 获取沪深300成分股
