@@ -5193,3 +5193,5 @@ AI 技术正在革新量化投资，从特征工程到策略执行，无处不�
 本项目内容均来源于互联网公开资料，仅供学习交流使用，版权归原作者所有。
 
 若原作者认为本项目引用内容存在侵权，请通过 issue 或邮件联系我，我们将在第一时间内删除或修正。
+
+- [Ours v1 MCP](https://github.com/oursmemeg-dev/ours-mcp) - Non-custodial BNB Smart Chain (`chainId: 56`, DefiLlama-indexed) & free 10M USDC testnet (`chainId: 97`) perpetual DEX & 24/7 Gold launchpad MCP server (48/50 tools), paired with [oursmeme-agent-skills](https://github.com/oursmemeg-dev/oursmeme-agent-skills).
